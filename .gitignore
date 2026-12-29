@@ -46,3 +46,6 @@ docs/superpowers/
 
 # Claude Code instructions (local)
 CLAUDE.md
+
+# raw Kaggle dataset, download it separately
+data/raw/*.csv
